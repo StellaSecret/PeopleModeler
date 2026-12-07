@@ -15,7 +15,7 @@
   "devDependencies": {
     "@playwright/test": "^1.65.2",
     "husky": "^9.1.6",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "serve": "^14.2.8"
   },
   "lint-staged": {
