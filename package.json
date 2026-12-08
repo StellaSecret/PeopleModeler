@@ -13,7 +13,7 @@
     "lint:secrets": "node scripts/check-secrets.js"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "husky": "^9.1.6",
     "lint-staged": "^17.6.3",
     "serve": "^14.2.8"
