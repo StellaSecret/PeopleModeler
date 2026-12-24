@@ -138,7 +138,7 @@ cargo clippy
 
 ### SPA Server (for E2E tests)
 ```bash
-python3 scripts/spa_server.py
+node scripts/spa_server.js
 ```
 
 ---
