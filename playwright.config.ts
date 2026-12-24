@@ -22,7 +22,7 @@ export default defineConfig({
   },
 
   webServer: {
-    command: 'python3 scripts/spa_server.py 4190 target/dx/peoplemodeler-app/release/web/public /PeopleModeler',
+    command: 'node scripts/spa_server.js 4190 target/dx/peoplemodeler-app/release/web/public /PeopleModeler',
     url: 'http://localhost:4190',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
